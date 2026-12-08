@@ -27,7 +27,7 @@ This is a student project. Trinity College Dublin doesn't run or endorse it. The
 2. Add the server to your MCP client. For Claude Code, using a release wheel:
 
    ```
-   claude mcp add -s user tcd-past-papers -- uvx --from https://github.com/mbdalpha/tcd-past-papers-mcp/releases/download/v0.1.1/tcd_past_papers_mcp-0.1.1-py3-none-any.whl tcd-past-papers-mcp
+   claude mcp add -s user tcd-past-papers -- uvx --from https://github.com/mbdalpha/tcd-past-papers-mcp/releases/download/v0.1.2/tcd_past_papers_mcp-0.1.2-py3-none-any.whl tcd-past-papers-mcp
    ```
 
    From a clone:
@@ -95,4 +95,4 @@ CI runs lint and tests on Linux, macOS and Windows, then builds the wheel and ru
 
 ## License
 
-[GNU Affero General Public License v3.0](LICENSE). If you run a modified version as a network service, you have to offer its source to the people who use it.
+[GNU Affero General Public License v3.0](LICENSE) or (at your option) any later version. If you run a modified version as a network service, you have to offer its source to the people who use it.
