@@ -1,9 +1,9 @@
 [project]
 name = "tcd-past-papers-mcp"
-version = "0.1.0"
+version = "0.1.1"
 description = "MCP server for Trinity College Dublin past exam papers"
 readme = "README.md"
-license = "MIT"
+license = "AGPL-3.0-only"
 license-files = ["LICENSE"]
 keywords = ["mcp", "model-context-protocol", "trinity-college-dublin", "tcd", "exam-papers"]
 classifiers = [
